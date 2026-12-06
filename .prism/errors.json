@@ -1,0 +1,145 @@
+{
+  "$comment": "Written by the Prism Obsidian plugin. `blocks` = status of the last render of each viz block, `errors` = errors of those renders, newest first. Line numbers are 1-based note lines. Entries are refreshed whenever a block renders in Obsidian (blocks render when visible). `interrupted` = the block was unloaded before it finished loading; render it with prism-render.mjs to get a result.",
+  "updated": "2026-11-19T11:08:08.957Z",
+  "blocks": {
+    "_прогресс/Графики.md#3": {
+      "block": "_прогресс/Графики.md#3",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 3,
+      "lines": {
+        "start": 88,
+        "end": 112
+      },
+      "title": "Самостоятельные попытки и прорывы",
+      "status": "error",
+      "renderedAt": "2026-11-19T11:02:27.890Z",
+      "errors": 1,
+      "warnings": 0
+    },
+    "#h0fdc1eac91": {
+      "block": "#h0fdc1eac91",
+      "notePath": "",
+      "title": "A month of money",
+      "status": "ok",
+      "renderedAt": "2026-11-19T11:02:28.184Z",
+      "errors": 0,
+      "warnings": 0
+    },
+    "_прогресс/Графики.md#2": {
+      "block": "_прогресс/Графики.md#2",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 60,
+        "end": 84
+      },
+      "title": "Отвлечения в пересчёте на час",
+      "status": "error",
+      "renderedAt": "2026-11-19T11:02:34.469Z",
+      "errors": 1,
+      "warnings": 0
+    },
+    "_прогресс/Графики.md#1": {
+      "block": "_прогресс/Графики.md#1",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 32,
+        "end": 56
+      },
+      "title": "Средняя и максимальная длительность сессии",
+      "status": "error",
+      "renderedAt": "2026-11-19T11:03:01.710Z",
+      "errors": 1,
+      "warnings": 0
+    },
+    "_прогресс/Графики.md#0": {
+      "block": "_прогресс/Графики.md#0",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 4,
+        "end": 28
+      },
+      "title": "Объём работы: минуты и количество сессий",
+      "status": "error",
+      "renderedAt": "2026-11-19T11:03:01.717Z",
+      "errors": 1,
+      "warnings": 0
+    }
+  },
+  "errors": [
+    {
+      "time": "2026-11-19T11:03:01.979Z",
+      "block": "_прогресс/Графики.md#0",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 0,
+      "lines": {
+        "start": 4,
+        "end": 28
+      },
+      "title": "Объём работы: минуты и количество сессий",
+      "kind": "unhandledrejection",
+      "message": "Unhandled promise rejection: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.",
+      "line": 9,
+      "blockLine": 5,
+      "column": 37,
+      "origin": "block",
+      "stack": "Error: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.\n    at Object.value (about:srcdoc:117:74173)\n    at render (about:srcdoc:156:37)"
+    },
+    {
+      "time": "2026-11-19T11:03:01.978Z",
+      "block": "_прогресс/Графики.md#1",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 1,
+      "lines": {
+        "start": 32,
+        "end": 56
+      },
+      "title": "Средняя и максимальная длительность сессии",
+      "kind": "unhandledrejection",
+      "message": "Unhandled promise rejection: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.",
+      "line": 37,
+      "blockLine": 5,
+      "column": 37,
+      "origin": "block",
+      "stack": "Error: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.\n    at Object.value (about:srcdoc:117:74173)\n    at render (about:srcdoc:156:37)"
+    },
+    {
+      "time": "2026-11-19T11:02:34.551Z",
+      "block": "_прогресс/Графики.md#2",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 2,
+      "lines": {
+        "start": 60,
+        "end": 84
+      },
+      "title": "Отвлечения в пересчёте на час",
+      "kind": "unhandledrejection",
+      "message": "Unhandled promise rejection: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.",
+      "line": 65,
+      "blockLine": 5,
+      "column": 37,
+      "origin": "block",
+      "stack": "Error: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.\n    at Object.value (about:srcdoc:117:74173)\n    at render (about:srcdoc:156:37)"
+    },
+    {
+      "time": "2026-11-19T11:02:28.280Z",
+      "block": "_прогресс/Графики.md#3",
+      "notePath": "_прогресс/Графики.md",
+      "blockIndex": 3,
+      "lines": {
+        "start": 88,
+        "end": 112
+      },
+      "title": "Самостоятельные попытки и прорывы",
+      "kind": "unhandledrejection",
+      "message": "Unhandled promise rejection: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.",
+      "line": 93,
+      "blockLine": 5,
+      "column": 37,
+      "origin": "block",
+      "stack": "Error: prism.note().table(\"^sessions\"): no such table. The note has no Markdown tables.\n    at Object.value (about:srcdoc:117:74173)\n    at render (about:srcdoc:156:37)"
+    }
+  ]
+}

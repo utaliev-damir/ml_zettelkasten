@@ -1,0 +1,9 @@
+{
+  "id": "session-journal-sync",
+  "name": "Session Journal Sync",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Creates journal sections for sessions from a Markdown table.",
+  "author": "Custom",
+  "isDesktopOnly": false
+}

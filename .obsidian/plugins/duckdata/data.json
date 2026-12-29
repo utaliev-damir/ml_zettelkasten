@@ -2,5 +2,5 @@
   "cdnMirror": "jsdelivr",
   "customCdnUrl": "",
   "memoryLimitMb": 0,
-  "queryTimeoutMs": 10
+  "queryTimeoutMs": 10000
 }
